@@ -49,7 +49,7 @@ export default function AuthPage({ mode }) {
             <span className="text-lg font-extrabold tracking-[-0.05em]">thoughtful<span className="text-indigo-600">.</span></span>
           </Link>
 
-          <p className="mb-2 text-xs font-bold uppercase tracking-[0.18em] text-indigo-600">Your ideas, in one place</p>
+          <p className="mb-2 text-xs font-bold uppercase tracking-[0.18em] text-indigo-600">Your ideas, in one place!</p>
           <h1 className="text-3xl font-extrabold tracking-[-0.05em] text-slate-900">{isRegister ? 'Create your account' : 'Welcome back'}</h1>
           <p className="mt-2 text-sm text-slate-500">{isRegister ? 'Sign up to start keeping your notes together.' : 'Sign in to pick up where you left off.'}</p>
 
